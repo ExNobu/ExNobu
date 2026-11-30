@@ -23,7 +23,7 @@ do
         SaveFolder = "ExNobu_BloxFruits.json",
         Discord = "https://discord.gg/kz88KRsgU", -- ganti dengan link Discord ExNobu kamu
         LogoAsset = "rbxassetid://84540713020443",                            -- opsional: "rbxassetid://ID_LOGO_KAMU"
-        OldLogoId = "139133492924057",
+        OldLogoId = "84540713020443",
         ShowIntro = true,
         ShowWatermark = true,
         WatchSeconds = 30,
